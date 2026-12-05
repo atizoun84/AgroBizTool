@@ -1,0 +1,19 @@
+{
+  "name": "AgroBizTool",
+  "short_name": "AgroBizTool",
+  "description": "Gestion des achats, du stock et des ventes de produits agricoles",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F0F2F5",
+  "theme_color": "#075E54",
+  "icons": [
+    {
+      "src": "./logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
